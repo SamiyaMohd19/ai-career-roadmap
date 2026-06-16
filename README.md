@@ -6,14 +6,6 @@ Users can specify their target role (or enter a custom niche title), list their 
 
 ---
 
-## 🎨 Visual Preview
-
-Here is a preview of the main dashboard, featuring progress indicators, vertical timeline milestones, and skill gap visualizations:
-
-![Pathfinder AI Dashboard Mockup](screenshots/dashboard.png)
-
----
-
 ## ✨ Key Features
 
 - **Multi-Step Onboarding Form**: A modern, glassmorphic questionnaire wizard capturing target paths, experience levels, current skills, study pacing, and resource preferences.
@@ -46,8 +38,6 @@ ai-career-roadmap/
 ├── style.css           # Design tokens, styling themes, and timelines
 ├── database.js         # Curriculums, resources, projects, and skills taxonomy
 ├── app.js              # State manager, dynamic generators, and tracking handlers
-├── screenshots/
-│   └── dashboard.png   # Dashboard visual preview screenshot
 └── README.md           # Project documentation and publishing guide
 ```
 
